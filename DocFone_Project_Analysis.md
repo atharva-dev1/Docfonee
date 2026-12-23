@@ -1,9 +1,7 @@
 # DocFone — Complete Technical Project Analysis
 **Project:** Doctor-Meet / DocFone  
 **Developer:** Anuj Kumar | **Team Member:** Atharva Sharma  
-**Course:** BCA — Project Code BCA-5005 | **College:** PSIT, Kanpur  
-**GitHub:** https://github.com/anujkumar-18/Doctor-Meet  
-**Live Website:** https://doctors-fone.vercel.app/  
+**Course:** BCA — Project Code BCA-5005 | **College:** PSIT, Kanpur   
 **Analysis Date:** October 2026 | **Codebase:** Verified from `c:\docmeet`
 
 ---
