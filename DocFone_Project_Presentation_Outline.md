@@ -2,7 +2,7 @@
 **Project:** Doctor-Meet / DocFone  
 **Developer:** Anuj Kumar | **Team Member:** Atharva Sharma  
 **Course:** BCA — Project Code BCA-5005 | **College:** PSIT, Kanpur  
-**Live Website:** https://doctors-fone.vercel.app/
+
 
 ---
 
